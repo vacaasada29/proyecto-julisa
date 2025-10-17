@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/generales.css">
+  <link rel="stylesheet" href="./css/catalogo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <div class="section-nav">
+    <div class="section-content">
+      <nav id="navbar" class="navbar">
+        <a href=""><img src="./img/logo julisa.webp" alt=""></a>
+        <div>
+          <button>
+            <i class="bi bi-cart4"></i>
+            <span>0</span>
+          </button>
+          <button id="openMenu"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+        <ul id="menu" class="nav-list">
+          <li><button id="closeMenu" class="closeMenu"><i class="fa-solid fa-circle-xmark"></i></button></li>
+          <li class="nav-item"><a href="./index.html#inicio" class="nav-link"><i class="bi bi-house-fill"></i> Inicio</a></li>
+          <li class="nav-item categorias"><p class="nav-link categoria">Catalogo</p></li>
+            <ul>
+              <li><button class="nav-link"><i class="bi bi-pencil-fill"></i> Escolares</button></li>
+              <li><button class="nav-link"><i class="bi bi-briefcase-fill"></i> Oficina</button></li>
+              <li><button class="nav-link"><i class="bi bi-scissors"></i> Manualidades</button></li>
+              <li><button class="nav-link"><i class="bi bi-basket-fill"></i> Snaks</button></li>
+            </ul>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+    <!-- animacion de entrada -->
+  <div class="animacion-entrada">
+    <div class="animacion">
+      <img src="./img/logo julisa.webp" alt="">
+    </div>
+  </div>
+
+  <!-- seccion de slider de productos -->
+  <div class="content-slider">
+    <ul>
+      <li><img src="./img/mas vendido 01.jpg" alt=""></li>
+      <li><img src="./img/mas vendido 02.webp" alt=""></li>
+      <li><img src="./img/mas vendido 03.webp" alt=""></li>
+      <li><img src="./img/mas vendido 04.jpeg" alt=""></li>
+      <li><img src="./img/mas vendido 05.jpeg" alt=""></li>
+      <li><img src="./img/mas vendido 06.jpg" alt=""></li>
+      <li><img src="./img/mas vendido 07.jpg" alt=""></li>
+      <li><img src="./img/mas vendido 08.webp" alt=""></li>
+    </ul>
+  </div>
+
+  <script src="./js/menu.js"></script>
+  <script src="./js/generales.js"></script>
+  <script src="./js/catalogo.js"></script>
+</body>
+</html>

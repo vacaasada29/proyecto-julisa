@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madeline</title>
+  <link rel="stylesheet" href="./css/generales.css">
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="icon" href="./img/logo julisa.webp">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <!-- seccion de menu -->
+  <div class="section-nav">
+    <div class="section-content">
+      <nav id="navbar" class="navbar">
+        <a href=""><img src="./img/logo julisa.webp" alt="">Libreria & Bazar</a>
+        <div>
+          <button id="openMenu"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+        <ul id="menu" class="nav-list">
+          <li><button id="closeMenu" class="closeMenu"><i class="fa-solid fa-circle-xmark"></i></button></li>
+          <li class="nav-item"><a href="./index.html#inicio" class="nav-link"><i class="bi bi-house-fill"></i> Inicio</a></li>
+          <li class="nav-item"><a href="./index.html#nosotros" class="nav-link"><i class="bi bi-people-fill"></i> Nosotros</a></li>
+          <li class="nav-item"><a href="./index.html#destacados" class="nav-link"><i class="bi bi-star-fill"></i> Destacados</a></li>
+          <li class="nav-item"><a href="./index.html#contacto" class="nav-link"><i class="bi bi-chat-dots-fill"></i> Contacto</a></li>
+          <li class="nav-item categorias"><a href="./catalogo.html" class="nav-link categoria"><i class="bi bi-bag-fill"></i> Catalogo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- animacion de entrada -->
+  <div class="animacion-entrada">
+    <div class="animacion">
+      <img src="./img/logo julisa.webp" alt="">
+    </div>
+  </div>
+
+  <!-- seccion de header -->
+  <section id="inicio" class="section-header">
+    <div class="section-content">
+      <div>
+        <h2>
+          <span>¡Comienza tu día con</span>
+          <span>materiales y buena energia</span>
+        </h2>
+        <p>
+          Bienvenidos a Madeline, donde cada detalle inspira creatividad ✨ y
+          cada regalo alegra el corazón. Desde útiles escolares hasta detalles
+          especiales, siempre encontrarás algo único para cada ocasión. 🎁
+        </p>
+        <div class="inicio-enlaces">
+          <div class="content__ver-mas">
+            <div class="ver-mas">
+              <div></div>
+              <a href="./catalogo.html">Catalogo</a>
+            </div>
+          </div>
+          <div class="content__ver-mas">
+            <div class="ver-mas ver-contacto">
+              <div></div>
+              <a href="./index.html#contacto">Contacto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- seccion de nosotros -->
+  <section id="nosotros" class="section-nosotros">
+    <div class="section-content">
+      <div class="animacion-nosotros">
+        <img src="./img/nosotros.png" alt="">
+      </div>
+      <div>
+        <div>
+          <h2 class="subtitulo">Nosotros</h2>
+        </div>
+        <p class="nosotros-description">En Papelería & Bazar Madeline, ubicada en José Olaya, llevamos más de 50 años ofreciendo útiles escolares, copias rápidas y detalles creativos con atención cercana y precios justos. Nos encanta acompañarte en tus tareas, ideas y momentos cotidianos, en un ambiente cálido donde lo esencial siempre está más cerca de lo que parece.</p>
+        <div class="nosotros-redes">
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- seccion de productos -->
+  <section id="destacados" class="section-destacados">
+    <div class="section-content">
+      <div class="content-titulo"><h2 class="subtitulo">Destacados</h2></div>
+      <div class="content-filtro">
+        <div class="custom-select">
+          <p>Ordenar por:</p>
+          <div class="selected">Recomendados</div>
+          <ul class="options">
+            <li data-value="az">A-Z</li>
+            <li data-value="za">Z-A</li>
+            <li data-value="mas">Más vendido</li>
+            <li data-value="menos">Menos vendido</li>
+            <li data-value="recomendados">Recomendados</li>
+            <li data-value="precioAsc">Precio: menor a mayor</li>
+            <li data-value="precioDes">Precio: mayor a menor</li>
+          </ul>
+        </div>
+      </div>
+      <div class="destacados-productos">
+        <!-- los productos se cargan desde el javascript -->
+      </div>
+      <div class="content__ver-mas">
+        <div class="ver-mas">
+          <div></div>
+          <a href="./catalogo.html">Ver mas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- section de contacto -->
+  <section id="contacto" class="section-contacto">
+    <div class="section-content">
+      <div class="titulo"><h2 class="subtitulo">Contactame</h2></div>
+      <div class="contact-detalles">
+        <div class="contact-info">
+          <h3>¡Estoy para ayudarte!</h3>
+          <p class="description">Nos encanta recibirte y atender tus consultas. Escríbenos si necesitas información, tienes dudas o solo quieres saludar 🤗. Tu confianza nos motiva a seguir dando lo mejor cada día.</p>
+          <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Av. del chavo del ocho 1258</p>
+          </div>
+          <div>
+            <a href="mailto:vacaAsadajulisa@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="mailto:VacaAsadajulisa@gmail.con">VacaAsadajulisa@gmail.con</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <p>Lunes - Viernes</p>
+              <p>10:00 AM - 20:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div id="content-mapa" class="mapa">
+          <iframe 
+            id="mapa"
+            src="https://www.google.com/maps/embed?pb=!4v1760414187154!6m8!1m7!1s4mSEyJ7fth7hzr4a-VoMxw!2m2!1d-11.84161691558602!2d-77.12329992583648!3f332.88719269203966!4f-22.873444806731953!5f0.7820865974627469" 
+            width="600" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">  
+          </iframe>
+        </div>
+        <div class="diagonal-izquierda"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- seccion donde va ha ir el boton flotante de whatsapp -->
+  <div id="whatsapp" class="content-whatsapp">
+    <a id="whatsappLink" target="_blank" rel="noopener noreferrer nofollow" href="https://wa.link/5jlk7f"><i class="fa-brands fa-whatsapp"></i></a>
+    <span id="whatsappMensaje">Contactame</span>
+  </div>
+
+  <!-- seccion de pie de pagina -->
+  <footer>
+    
+  </footer>
+
+
+  <script src="./js/generales.js"></script>
+  <script src="./js/menu.js"></script>
+  <script src="./js/destacados.js"></script>
+</body>
+</html>
